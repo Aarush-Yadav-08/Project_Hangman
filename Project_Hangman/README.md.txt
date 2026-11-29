@@ -6,11 +6,11 @@
 **Project Name:** Hangman Game
 
 ## Student Details
-- Name: Parth Arora
-- Roll Number: 26CSU426 
+- Name: Aarush Yadav
+- Roll Number: 26CSU128 
 - Team Members: Palak Yadav -: 26CSU117
 	      : Sahebveer Singh -: 26CSU410 
-              : Aarush Yadav -: 26CSU128 
+              : Parth Arora -: 26CSU426 
               : Sanvi Gulati -: 26CSU121
               : Vandita Pal -: 26CSU125 
 
